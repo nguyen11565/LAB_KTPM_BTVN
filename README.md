@@ -3,9 +3,9 @@
 Báo cáo và mã nguồn thực hành **Bài 1 – Kiểm thử đơn vị với JUnit** trên Apache NetBeans IDE sử dụng Maven và JUnit Jupiter 6.1.1.
 
 ## Thông tin sinh viên
-- **Họ và tên:** `...`
-- **MSSV:** `...`
-- **Lớp:** `...`
+- **Họ và tên:** `Hoàng Tuấn Nguyên`
+- **MSSV:** `1250080120`
+- **Lớp:** `12_ĐH_CNPM2`
 - **Môn học:** Kiểm thử phần mềm
 
 ---
